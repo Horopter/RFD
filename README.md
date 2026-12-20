@@ -27,3 +27,12 @@ Version 2.8 : Code isolation. I have removed the code of sprites from here. At t
 Version 2.9 : Support for Windows enabled. <br/>
 Version 3.0 : Submission update <br/>
 
+## Versions
+
+| Version | Branch | Tag | Source |
+|---|---|---|---|
+| 0.1 | `version/0.1-koch-snowflake` | `v0.1` | `koch-snowflake`, the earlier fractal-geometry study |
+| 1.0 | `version/1.0-rfd-codeblocks` | `v1.0` | `RFD` `codeblocks` branch |
+| 1.1 | `version/1.1-rfd-master` | `v1.1` | `RFD` `master` before this merge |
+
+`master` remains the RFD project tree. See `VERSIONS.md`.
